@@ -1,0 +1,4 @@
+Name: Ved Trivedi
+Age: 18
+Course: B.tech CSE
+Record saved successfully!
